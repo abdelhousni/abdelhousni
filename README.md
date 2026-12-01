@@ -30,6 +30,12 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 
 ### TIL
 <!-- tils starts -->
+[Two RKE2 kubeconfigs merge into one cluster: rename before you merge](https://til.housni.eu/kubernetes/merge-kubeconfig-rke2-default-names.html) - 2026-11-30
+
+[Signed commits shown as "Unverified" on GitHub: the signature is checked against the committer](https://til.housni.eu/git/unverified-commits-from-a-cloud-session.html) - 2026-11-30
+
+[Adding Pagefind search to a static site built in Python](https://til.housni.eu/github-pages/pagefind-search-on-a-static-site-built-in-python.html) - 2026-11-30
+
 [Homebrew, Nix and pkgx: the same CLI tools on Ubuntu, Fedora and Arch](https://til.housni.eu/package-managers/homebrew-nix-pkgx-cross-distribution-cli-tools.html) - 2026-11-29
 
 [The package manager map: one portable environment for WSL2 and VMs, from apt to OCI images](https://til.housni.eu/package-managers/portable-environment-map-package-managers-to-images.html) - 2026-11-29
@@ -39,12 +45,6 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 [Docker Swarm and Kubernetes side by side: the same concepts, two vocabularies](https://til.housni.eu/containers/docker-swarm-vs-kubernetes-cheat-sheet.html) - 2026-11-19
 
 [NixOS on WSL2: a short admin runbook, and the files WSL manages instead of NixOS](https://til.housni.eu/nixos/nixos-wsl-admin-runbook.html) - 2026-11-13
-
-[Loadable modules for a custom WSL2 kernel: a `modules.vhdx` and one `.wslconfig` line](https://til.housni.eu/linux/wsl2-kernel-modules-vhdx.html) - 2026-11-10
-
-[Building a custom WSL2 kernel on GitHub Actions: `KCFLAGS`, not `CFLAGS`](https://til.housni.eu/linux/wsl2-kernel-on-github-actions.html) - 2026-11-10
-
-[Kustomize overlays: trimming an upstream release without editing it](https://til.housni.eu/kubernetes/kustomize-overlays-trimming-an-upstream-release.html) - 2026-11-08
 <!-- tils ends -->
 More on [My technical blog https://til.housni.eu](https://til.housni.eu/)
 </td></tr></table>
