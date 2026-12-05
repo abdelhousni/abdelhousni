@@ -30,6 +30,10 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 
 ### TIL
 <!-- tils starts -->
+[PDCA, the Deming cycle, as a DevSecOps service design process](https://til.housni.eu/devops/pdca-deming-wheel-applied-to-devsecops-work.html) - 2026-12-04
+
+[The documents a service needs, by time and by stakeholder](https://til.housni.eu/devops/service-design-and-transition-documents.html) - 2026-12-04
+
 [Two RKE2 kubeconfigs merge into one cluster: rename before you merge](https://til.housni.eu/kubernetes/merge-kubeconfig-rke2-default-names.html) - 2026-11-30
 
 [Signed commits shown as "Unverified" on GitHub: the signature is checked against the committer](https://til.housni.eu/git/unverified-commits-from-a-cloud-session.html) - 2026-11-30
@@ -41,10 +45,6 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 [The package manager map: one portable environment for WSL2 and VMs, from apt to OCI images](https://til.housni.eu/package-managers/portable-environment-map-package-managers-to-images.html) - 2026-11-29
 
 [apt, dnf and pacman side by side: one cheat sheet for Ubuntu 26.04, Fedora 45 and Arch](https://til.housni.eu/package-managers/apt-dnf-pacman-side-by-side-ubuntu-fedora-arch.html) - 2026-11-29
-
-[Docker Swarm and Kubernetes side by side: the same concepts, two vocabularies](https://til.housni.eu/containers/docker-swarm-vs-kubernetes-cheat-sheet.html) - 2026-11-19
-
-[NixOS on WSL2: a short admin runbook, and the files WSL manages instead of NixOS](https://til.housni.eu/nixos/nixos-wsl-admin-runbook.html) - 2026-11-13
 <!-- tils ends -->
 More on [My technical blog https://til.housni.eu](https://til.housni.eu/)
 </td></tr></table>
