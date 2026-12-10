@@ -23,6 +23,8 @@ I'm also certified in :<br/>
 
 ### Recent releases
 <!-- recent_releases starts -->
+[arabe-enfants Application Android 1.0.12](https://github.com/abdelhousni/arabe-enfants/releases/tag/apk-1.0.12) - 2026-12-10
+
 [Shell-Scripts test](https://github.com/abdelhousni/Shell-Scripts/releases/tag/test) - 2020-10-10
 <!-- recent_releases ends -->
 More [releases](https://github.com/abdelhousni?tab=repositories)
