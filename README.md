@@ -23,7 +23,7 @@ I'm also certified in :<br/>
 
 ### Recent releases
 <!-- recent_releases starts -->
-[arabe-enfants Application Android 1.0.12](https://github.com/abdelhousni/arabe-enfants/releases/tag/apk-1.0.12) - 2026-12-10
+[arabe-enfants Mes mots en arabe 1.3.0](https://github.com/abdelhousni/arabe-enfants/releases/tag/v1.3.0) - 2026-12-11
 
 [Shell-Scripts test](https://github.com/abdelhousni/Shell-Scripts/releases/tag/test) - 2020-10-10
 <!-- recent_releases ends -->
