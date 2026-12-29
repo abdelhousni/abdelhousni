@@ -32,21 +32,21 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 
 ### TIL
 <!-- tils starts -->
+[From a push to a run over SSH: Semaphore UI, GitLab, a schedule and a second user, roughly](https://til.housni.eu/ansible/semaphore-ui-gitlab-ssh-schedule-second-user.html) - 2026-12-29
+
+[Ansible controllers in 2026: AWX paused, AAP, Semaphore UI, or plain CI](https://til.housni.eu/ansible/ansible-controllers-2026-awx-aap-semaphore-ci.html) - 2026-12-29
+
+[Ansible Development Tools (ADT): one install, and the Python version decides what you get](https://til.housni.eu/ansible/ansible-development-tools-adt.html) - 2026-12-29
+
+[A playbook hangs at fact gathering or `service\_facts`: find the blocking call, then bound it](https://til.housni.eu/ansible/playbook-hangs-at-fact-gathering-or-service-facts.html) - 2026-12-29
+
+[Uploading files larger than Artifactory's upload limit](https://til.housni.eu/artifactory/uploading-files-larger-than-the-ui-limit.html) - 2026-12-29
+
+[Docker Hub said 429: pulling base images from the distributions' own registries and a Docker Hub mirror, then trusting the proxy inside the containers](https://til.housni.eu/claude-code/docker-hub-rate-limit-registries-mirror-proxy-ca.html) - 2026-12-29
+
+[Starting with Jev in Claude Code: a plugin that adds a skill, and an API key for experiments](https://til.housni.eu/claude-code/typesafe-jev-plugin.html) - 2026-12-29
+
 [`docker pull` of a public image fails with "error getting credentials": the CLI picked a keyring helper by itself](https://til.housni.eu/containers/docker-pull-error-getting-credentials-keyring-helper.html) - 2026-12-29
-
-[Installing git, gh, and glab, and the auth each one actually needs](https://til.housni.eu/git/git-gh-glab-install-and-auth.html) - 2026-12-29
-
-[A wildcard certificate for a private Kubernetes cluster: cert-manager, DNS-01 and deSEC](https://til.housni.eu/tls/cert-manager-dns-01-desec-private-kubernetes.html) - 2026-12-29
-
-[A first Ansible controller in one evening: Semaphore UI in one container, one playbook, one button](https://til.housni.eu/ansible/semaphore-ui-first-controller-one-container.html) - 2026-12-29
-
-[PDCA, the Deming cycle, as a DevSecOps service design process](https://til.housni.eu/devops/pdca-deming-wheel-applied-to-devsecops-work.html) - 2026-12-04
-
-[The documents a service needs, by time and by stakeholder](https://til.housni.eu/devops/service-design-and-transition-documents.html) - 2026-12-04
-
-[Two RKE2 kubeconfigs merge into one cluster: rename before you merge](https://til.housni.eu/kubernetes/merge-kubeconfig-rke2-default-names.html) - 2026-11-30
-
-[Signed commits shown as "Unverified" on GitHub: the signature is checked against the committer](https://til.housni.eu/git/unverified-commits-from-a-cloud-session.html) - 2026-11-30
 <!-- tils ends -->
 More on [My technical blog https://til.housni.eu](https://til.housni.eu/)
 </td></tr></table>
