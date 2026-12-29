@@ -32,9 +32,13 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 
 ### TIL
 <!-- tils starts -->
-[A first Ansible controller in one evening: Semaphore UI in one container, one playbook, one button](https://til.housni.eu/ansible/semaphore-ui-first-controller-one-container.html) - 2026-12-29
-
 [`docker pull` of a public image fails with "error getting credentials": the CLI picked a keyring helper by itself](https://til.housni.eu/containers/docker-pull-error-getting-credentials-keyring-helper.html) - 2026-12-29
+
+[Installing git, gh, and glab, and the auth each one actually needs](https://til.housni.eu/git/git-gh-glab-install-and-auth.html) - 2026-12-29
+
+[A wildcard certificate for a private Kubernetes cluster: cert-manager, DNS-01 and deSEC](https://til.housni.eu/tls/cert-manager-dns-01-desec-private-kubernetes.html) - 2026-12-29
+
+[A first Ansible controller in one evening: Semaphore UI in one container, one playbook, one button](https://til.housni.eu/ansible/semaphore-ui-first-controller-one-container.html) - 2026-12-29
 
 [PDCA, the Deming cycle, as a DevSecOps service design process](https://til.housni.eu/devops/pdca-deming-wheel-applied-to-devsecops-work.html) - 2026-12-04
 
@@ -43,10 +47,6 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 [Two RKE2 kubeconfigs merge into one cluster: rename before you merge](https://til.housni.eu/kubernetes/merge-kubeconfig-rke2-default-names.html) - 2026-11-30
 
 [Signed commits shown as "Unverified" on GitHub: the signature is checked against the committer](https://til.housni.eu/git/unverified-commits-from-a-cloud-session.html) - 2026-11-30
-
-[Adding Pagefind search to a static site built in Python](https://til.housni.eu/github-pages/pagefind-search-on-a-static-site-built-in-python.html) - 2026-11-30
-
-[Homebrew, Nix and pkgx: the same CLI tools on Ubuntu, Fedora and Arch](https://til.housni.eu/package-managers/homebrew-nix-pkgx-cross-distribution-cli-tools.html) - 2026-11-29
 <!-- tils ends -->
 More on [My technical blog https://til.housni.eu](https://til.housni.eu/)
 </td></tr></table>
