@@ -32,21 +32,21 @@ More [releases](https://github.com/abdelhousni?tab=repositories)
 
 ### TIL
 <!-- tils starts -->
+[GitLab on Kubernetes: the Helm chart or the GitLab Operator, and whether the Operator makes an upgrade easier](https://til.housni.eu/gitlab/gitlab-helm-chart-vs-gitlab-operator.html) - 2027-01-02
+
+[Keep the SOPS age key in Bitwarden: `SOPS\_AGE\_KEY\_CMD` runs `bw`, and no file holds the key in clear](https://til.housni.eu/secrets/sops-age-key-from-bitwarden-cli.html) - 2027-01-02
+
+[A 503 maintenance page for everyone except your own IP, on current Apache](https://til.housni.eu/apache/maintenance-mode-allow-one-ip.html) - 2027-01-02
+
+[Diagnosing "works in some browsers, fails in others" with a missing intermediate](https://til.housni.eu/tls/checking-a-certificate-chain-with-openssl.html) - 2027-01-02
+
+[The HorizontalPodAutoscaler scales on an average, and it can't see a quota](https://til.housni.eu/kubernetes/horizontal-pod-autoscaler-rke2.html) - 2027-01-02
+
+[Ignore your own scratch files without touching `.gitignore`: use `.git/info/exclude`](https://til.housni.eu/git/ignore-local-files-without-touching-gitignore.html) - 2027-01-02
+
 [From a push to a run over SSH: Semaphore UI, GitLab, a schedule and a second user, roughly](https://til.housni.eu/ansible/semaphore-ui-gitlab-ssh-schedule-second-user.html) - 2026-12-29
 
 [Ansible controllers in 2026: AWX paused, AAP, Semaphore UI, or plain CI](https://til.housni.eu/ansible/ansible-controllers-2026-awx-aap-semaphore-ci.html) - 2026-12-29
-
-[Ansible Development Tools (ADT): one install, and the Python version decides what you get](https://til.housni.eu/ansible/ansible-development-tools-adt.html) - 2026-12-29
-
-[A playbook hangs at fact gathering or `service\_facts`: find the blocking call, then bound it](https://til.housni.eu/ansible/playbook-hangs-at-fact-gathering-or-service-facts.html) - 2026-12-29
-
-[Uploading files larger than Artifactory's upload limit](https://til.housni.eu/artifactory/uploading-files-larger-than-the-ui-limit.html) - 2026-12-29
-
-[Docker Hub said 429: pulling base images from the distributions' own registries and a Docker Hub mirror, then trusting the proxy inside the containers](https://til.housni.eu/claude-code/docker-hub-rate-limit-registries-mirror-proxy-ca.html) - 2026-12-29
-
-[Starting with Jev in Claude Code: a plugin that adds a skill, and an API key for experiments](https://til.housni.eu/claude-code/typesafe-jev-plugin.html) - 2026-12-29
-
-[`docker pull` of a public image fails with "error getting credentials": the CLI picked a keyring helper by itself](https://til.housni.eu/containers/docker-pull-error-getting-credentials-keyring-helper.html) - 2026-12-29
 <!-- tils ends -->
 More on [My technical blog https://til.housni.eu](https://til.housni.eu/)
 </td></tr></table>
